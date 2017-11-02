@@ -46,13 +46,6 @@ https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignment
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments9/blob/master/documentation/53.PNG)
 
-> ## for insertion
-
-![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments9/blob/master/documentation/54.PNG)
-
-> ## for searching
-
-![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments9/blob/master/documentation/55.PNG)
 
 > ## output
 
