@@ -32,7 +32,11 @@ it can be retrieved any time.
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments9/blob/master/documentation/Screenshot%20(58).png)
 
+## when i inserted first pizza
+
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments9/blob/master/documentation/Screenshot%20(54).png)
+
+## when i add two items
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments9/blob/master/documentation/Screenshot%20(55).png)
 
