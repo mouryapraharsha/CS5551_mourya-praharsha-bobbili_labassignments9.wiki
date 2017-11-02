@@ -17,11 +17,10 @@ the url of collection database is given in the mongo-collection, so that data ca
 
 using mlab- inserted some data, so that it is saved in the database.
 it can be retrieved any time.
-
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments9/blob/master/documentation/Screenshot%20(60).png)
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments9/blob/master/documentation/Screenshot%20(59).png)
 
-![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments9/blob/master/documentation/Screenshot%20(60).png)
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments9/blob/master/documentation/Screenshot%20(61).png)
 
